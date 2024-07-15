@@ -1,10 +1,8 @@
-# Welcome to Envi Picker
-
 ![Welcome Image](https://github.com/ngtrungt/EnviPicker/blob/main/COVER.png)
 
 ## Introduction
 
-Welcome to my site! I am excited to introduce my media picker library. This library is designed to make it easier for you to integrate versatile and customizable media picker components into your Unity applications.
+Welcome to Envi Picker! I am excited to introduce my media picker library. This library is designed to make it easier for you to integrate versatile and customizable media picker components into your Unity applications.
 
 ### Key Features:
 - **Easy Integration:** Simple to set up and use in your mobile projects.
