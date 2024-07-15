@@ -1,6 +1,6 @@
 # Welcome to Envi Picker
 
-![Welcome Image](https://via.placeholder.com/600x300)
+![Welcome Image](https://github.com/ngtrungt/EnviPicker/blob/main/COVER.png)
 
 ## Introduction
 
