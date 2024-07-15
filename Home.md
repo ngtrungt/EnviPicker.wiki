@@ -12,7 +12,7 @@ Welcome to my site! I am excited to introduce my media picker library. This libr
 - **Lightweight:** Minimal footprint to keep your applications fast and responsive.
 - **Cross-Platform Compatibility:** Works seamlessly across both iOS and Android.
 
-Explore our documentation and get started with my media picker library today!
+Explore my documentation and get started with my media picker library today!
 
 ## Contact Us
 
