@@ -10,7 +10,7 @@ Welcome to Envi Picker! I am excited to introduce my media picker library. This 
 - **Lightweight:** Minimal footprint to keep your applications fast and responsive.
 - **Cross-Platform Compatibility:** Works seamlessly across both iOS and Android.
 
-Explore my documentation and get started with my media picker library today!
+Explore my [integration document](https://github.com/ngtrungt/EnviPicker) and get started with my media picker library today!
 
 ## Contact Us
 
